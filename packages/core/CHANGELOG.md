@@ -1,5 +1,12 @@
 # @assistant-ui/core
 
+## 0.1.11
+
+### Patch Changes
+
+- de29641: fix(core): start RemoteThreadList isLoading as true
+- ec50e8a: fix(core): prevent resolved history tool calls from re-executing
+
 ## 0.1.10
 
 ### Patch Changes

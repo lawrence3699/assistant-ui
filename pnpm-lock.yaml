@@ -2704,7 +2704,7 @@ importers:
   packages/react:
     dependencies:
       '@assistant-ui/core':
-        specifier: ^0.1.10
+        specifier: ^0.1.11
         version: link:../core
       '@assistant-ui/store':
         specifier: ^0.2.6
@@ -2941,7 +2941,7 @@ importers:
   packages/react-google-adk:
     dependencies:
       '@assistant-ui/core':
-        specifier: ^0.1.10
+        specifier: ^0.1.11
         version: link:../core
       '@assistant-ui/store':
         specifier: ^0.2.6
@@ -3049,7 +3049,7 @@ importers:
   packages/react-ink-markdown:
     dependencies:
       '@assistant-ui/core':
-        specifier: ^0.1.10
+        specifier: ^0.1.11
         version: link:../core
       '@assistant-ui/store':
         specifier: ^0.2.6

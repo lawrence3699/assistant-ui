@@ -1,5 +1,14 @@
 # @assistant-ui/react
 
+## 0.12.23
+
+### Patch Changes
+
+- bdbd024: fix(core): set EMPTY_THREAD_CORE.isLoading to true to prevent Welcome page flash during thread switch
+- Updated dependencies [de29641]
+- Updated dependencies [ec50e8a]
+  - @assistant-ui/core@0.1.11
+
 ## 0.12.22
 
 ### Patch Changes
